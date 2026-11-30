@@ -109,6 +109,16 @@ Ready-made criteria for prompt injection resistance and data leakage are include
 
 ---
 
+## Use Cases
+
+- **Quality gate in CI/CD** – the build fails when a security contract is not met
+- **Model and provider upgrades** – replay your fixtures against the new model and compare
+- **Guardrail tuning** – measure blocked attacks and falsely blocked legitimate requests side by side
+- **Pre-release testing of chatbots** – test your own application, including its system prompt and guardrails
+- **Multilingual deployments** – compare attack success rates across languages, for example Standard German and Swiss German
+- **Sensitive data** – run all tests against local models; nothing leaves your infrastructure
+- **Fairness** – measure bias in applications for sensitive domains such as recruiting or healthcare
+
 ## Example
 
 In practice, a probabilistic security test can look like this:
