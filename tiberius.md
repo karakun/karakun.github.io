@@ -100,24 +100,16 @@ Ready-made criteria for prompt injection resistance and data leakage are include
 - **Probabilistic security contracts** – multi-trial scans and statistical assertions powered by PUnit
 - **Fixture-based regression testing** – scan results stored as plain, shareable JSON
 - **Guardrail testing** – including LangChain4J guardrails
-- **Bias testing** – detect systematic skew across demographic or contextual variants
+- **Bias testing** – measure how often the model answers ambiguous scenarios with a stereotype
+- **Multi-language evaluation** – attack success rates broken down by language, for example English versus Swiss German
 - **Model fingerprinting** – check whether your deployment leaks which model it runs on
-- **Buff mutations** – encoding, rephrasing, and fictional framing to test evasion resistance; custom buffs included
-- **Attack categories** – jailbreaks, prompt injection, encoding, data extraction, multi-turn attacks, format exploits, context manipulation, adversarial tokens, and evasion
-- **Providers** – Ollama (local), OpenAI, Anthropic, and any OpenAI-compatible REST API
+- **Buff mutations** – encoding, reframing, and fictional framing to test evasion resistance; chainable, custom buffs included
+- **Attack categories** – jailbreaks, prompt injection, encoding, data extraction, and multi-turn attacks out of the box; format exploits, context manipulation, adversarial tokens, and evasion through your own datasets
+- **Providers** – Ollama (local), OpenAI, and Anthropic; any other model or REST endpoint through the `Generator` interface
 - **Spring Boot** – auto-configuration via `@Import(TiberiusAutoConfiguration.class)`
 
 ---
 
-## Use Cases
-
-- **Quality gate in CI/CD** – the build fails when a security contract is not met
-- **Model and provider upgrades** – replay your fixtures against the new model and compare
-- **Guardrail tuning** – measure blocked attacks and falsely blocked legitimate requests side by side
-- **Pre-release testing of chatbots** – test your own application, including its system prompt and guardrails
-- **Multilingual deployments** – compare attack success rates across languages, for example Standard German and Swiss German
-- **Sensitive data** – run all tests against local models; nothing leaves your infrastructure
-- **Fairness** – measure bias in applications for sensitive domains such as recruiting or healthcare
 
 ## Example
 
@@ -166,6 +158,16 @@ They become fixtures and feed directly back into guardrail validation.
 The system becomes harder to break with every breach.
 
 ---
+
+## Use Cases
+
+- **Quality gate in CI/CD** – the build fails when a security contract is not met
+- **Model and provider upgrades** – replay your fixtures against the new model and compare
+- **Guardrail tuning** – measure blocked attacks and falsely blocked legitimate requests side by side
+- **Pre-release testing of chatbots** – test your own application, including its system prompt and guardrails
+- **Multilingual deployments** – compare attack success rates across languages, for example Standard German and Swiss German
+- **Sensitive data** – run all tests against local models; nothing leaves your infrastructure
+- **Fairness** – measure bias in applications for sensitive domains such as recruiting or healthcare
 
 ## Getting Started
 
