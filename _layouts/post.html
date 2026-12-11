@@ -71,7 +71,7 @@ layout: page
           {% endfor %}
         </div>
         {%- endif -%}
-        {%- if page.categories -%}
+        {%- if page.categories.size > 0 -%}
         <div class="post-tags info">
           <div class="field is-grouped is-grouped-multiline">
             {% for category in site.categories %}
