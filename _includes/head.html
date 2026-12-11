@@ -9,11 +9,22 @@
     <meta property="og:image" content="{{ site.url }}/assets/images/raccoon.png" />
   {%- endif -%}
 
+  {%- comment -%}
+    People pages have no title in their front matter; Jekyll would use the
+    file name ("jochen"). Derive the full name instead.
+  {%- endcomment -%}
+  {%- if page.collection == 'people' and page.firstName -%}
+    {%- assign person_title = page.firstName | append: ' ' | append: page.lastName | strip -%}
+  {%- endif -%}
+
   {%- if paginator and paginator.page > 1 -%}
     <title>{{ site.title | escape }} – Page {{ paginator.page }} of {{ paginator.total_pages }}</title>
     {%- capture seo_tags -%}{%- seo title=false -%}{%- endcapture -%}
   {%- elsif page.seo_title -%}
     <title>{{ page.seo_title | escape }}</title>
+    {%- capture seo_tags -%}{%- seo title=false -%}{%- endcapture -%}
+  {%- elsif person_title -%}
+    <title>{{ person_title | escape }} | {{ site.title | escape }}</title>
     {%- capture seo_tags -%}{%- seo title=false -%}{%- endcapture -%}
   {%- else -%}
     {%- capture seo_tags -%}{%- seo -%}{%- endcapture -%}
@@ -32,6 +43,11 @@
     {%- if page.collection == 'people' -%}{%- assign og_type = 'profile' -%}{%- endif -%}
     {%- capture og_type_meta -%}<meta property="og:type" content="{{ og_type }}" />{%- endcapture -%}
     {%- assign seo_tags = seo_tags | remove: published_meta | replace: '<meta property="og:type" content="article" />', og_type_meta -%}
+  {%- endif -%}
+  {%- if person_title -%}
+    {%- capture old_title -%}content="{{ page.title | escape }}"{%- endcapture -%}
+    {%- capture new_title -%}content="{{ person_title | escape }}"{%- endcapture -%}
+    {%- assign seo_tags = seo_tags | replace: old_title, new_title -%}
   {%- endif -%}
   {%- if page.authors -%}
     {%- assign first_author = site.people | where: 'name', page.authors[0] | first -%}
