@@ -8,6 +8,7 @@ header:
   image: webstart
   text: Open<span class="my-karakun">JDK</span> downloads
 hidden: true
+description: "Overview of vendors and organisations that provide OpenJDK builds of Java, with download links and background on Oracle JDK licensing."
 ---
 ## About Oracle JDK
 As you might already know Java will change at the end of the year based on the new Java release train and

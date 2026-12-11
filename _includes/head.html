@@ -44,6 +44,12 @@
     {%- capture og_type_meta -%}<meta property="og:type" content="{{ og_type }}" />{%- endcapture -%}
     {%- assign seo_tags = seo_tags | remove: published_meta | replace: '<meta property="og:type" content="article" />', og_type_meta | replace: '<meta property="og:type" content="website" />', og_type_meta -%}
   {%- endif -%}
+  {%- if paginator and paginator.page > 1 and page.description -%}
+    {%- comment -%} Archive pages would otherwise repeat the homepage description {%- endcomment -%}
+    {%- capture old_description -%}content="{{ page.description | escape }}"{%- endcapture -%}
+    {%- capture new_description -%}content="Older articles from the {{ site.title | escape }}, page {{ paginator.page }} of {{ paginator.total_pages }}: posts on Java, open source, software testing and AI engineering."{%- endcapture -%}
+    {%- assign seo_tags = seo_tags | replace: old_description, new_description -%}
+  {%- endif -%}
   {%- if person_title -%}
     {%- capture old_title -%}content="{{ page.title | escape }}"{%- endcapture -%}
     {%- capture new_title -%}content="{{ person_title | escape }}"{%- endcapture -%}

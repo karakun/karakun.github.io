@@ -8,4 +8,5 @@ header:
   image: home
 nav:
   bottom: false
+description: "Who runs the Karakun Developer Hub: contact details of Karakun AG in Basel, alumni, partners such as the Eclipse Foundation and ASAM, and image credits."
 ---
