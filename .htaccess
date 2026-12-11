@@ -17,6 +17,17 @@ ErrorDocument 404 /404.html
 Options -MultiViews
 RewriteEngine On
 
+# People and talk pages are canonical without .html; redirect the .html
+# variants (also from www, in a single hop). THE_REQUEST is the original
+# request line, so the internal .html rewrite below does not trigger this
+# rule again.
+RewriteCond %{THE_REQUEST} \s/(people|talks)/([^\s?]+)\.html[\s?]
+RewriteRule ^ https://karakun.dev/%1/%2 [R=301,NE,L]
+
+# Serve the site from the apex domain only
+RewriteCond %{HTTP_HOST} ^www\.karakun\.dev$ [NC]
+RewriteRule ^ https://karakun.dev%{REQUEST_URI} [R=301,L]
+
 # Preserve existing URLs without a .html extension.
 # Only rewrite when the requested path is neither a file nor a directory
 # and a matching .html file exists.
