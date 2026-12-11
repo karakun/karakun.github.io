@@ -11,13 +11,38 @@
 
   {%- if paginator and paginator.page > 1 -%}
     <title>{{ site.title | escape }} – Page {{ paginator.page }} of {{ paginator.total_pages }}</title>
-    {%- seo title=false -%}
+    {%- capture seo_tags -%}{%- seo title=false -%}{%- endcapture -%}
   {%- elsif page.seo_title -%}
     <title>{{ page.seo_title | escape }}</title>
-    {%- seo title=false -%}
+    {%- capture seo_tags -%}{%- seo title=false -%}{%- endcapture -%}
   {%- else -%}
-    {%- seo -%}
-  {%- endif -%}	
+    {%- capture seo_tags -%}{%- seo -%}{%- endcapture -%}
+  {%- endif -%}
+
+  {%- comment -%}
+    jekyll-seo-tag's JSON-LD is replaced by structured-data.html. People and
+    talk documents get the build time as their date, so they must not be
+    announced as articles with a publish time.
+  {%- endcomment -%}
+  {%- assign seo_parts = seo_tags | split: '<script type="application/ld+json">' -%}
+  {%- assign seo_tags = seo_parts[0] | append: '<!-- End Jekyll SEO tag -->' -%}
+  {%- if page.collection == 'people' or page.collection == 'talks' -%}
+    {%- capture published_meta -%}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}" />{%- endcapture -%}
+    {%- assign og_type = 'website' -%}
+    {%- if page.collection == 'people' -%}{%- assign og_type = 'profile' -%}{%- endif -%}
+    {%- capture og_type_meta -%}<meta property="og:type" content="{{ og_type }}" />{%- endcapture -%}
+    {%- assign seo_tags = seo_tags | remove: published_meta | replace: '<meta property="og:type" content="article" />', og_type_meta -%}
+  {%- endif -%}
+  {%- if page.authors -%}
+    {%- assign first_author = site.people | where: 'name', page.authors[0] | first -%}
+    {%- if first_author -%}
+      {%- capture slug_meta -%}<meta name="author" content="{{ page.authors[0] }}" />{%- endcapture -%}
+      {%- capture name_meta -%}<meta name="author" content="{{ first_author.firstName }} {{ first_author.lastName }}" />{%- endcapture -%}
+      {%- assign seo_tags = seo_tags | replace: slug_meta, name_meta -%}
+    {%- endif -%}
+  {%- endif -%}
+  {{ seo_tags }}
+  {%- include structured-data.html -%}
 
   <meta name="color-scheme" content="light dark">
   <script>
