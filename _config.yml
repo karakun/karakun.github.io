@@ -54,6 +54,14 @@ highlighter: rouge
 kramdown:
   syntax_highlighter: rouge
   input: GFM
+  # formerly implied by the github-pages gem
+  hard_wrap: false
+  gfm_quirks: paragraph_end
+  math_engine: mathjax
+  syntax_highlighter_opts:
+    default_lang: plaintext
+# formerly implied by the github-pages gem: posts dated in the future are published
+future: true
 plugins:
   - jekyll-seo-tag
   - jekyll-feed

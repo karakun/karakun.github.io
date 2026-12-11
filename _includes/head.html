@@ -42,7 +42,7 @@
     {%- assign og_type = 'website' -%}
     {%- if page.collection == 'people' -%}{%- assign og_type = 'profile' -%}{%- endif -%}
     {%- capture og_type_meta -%}<meta property="og:type" content="{{ og_type }}" />{%- endcapture -%}
-    {%- assign seo_tags = seo_tags | remove: published_meta | replace: '<meta property="og:type" content="article" />', og_type_meta -%}
+    {%- assign seo_tags = seo_tags | remove: published_meta | replace: '<meta property="og:type" content="article" />', og_type_meta | replace: '<meta property="og:type" content="website" />', og_type_meta -%}
   {%- endif -%}
   {%- if person_title -%}
     {%- capture old_title -%}content="{{ page.title | escape }}"{%- endcapture -%}
