@@ -10,6 +10,7 @@ header:
   text: Participate in <span class="my-karakun">Karakun's open source</span> projects
 nav:
   bottom: false
+description: "Why and how contributors to Karakun's open source projects sign a Contributor License Agreement (CLA)."
 ---
 ## Why are we doing this
 Thank you for your interest in the open source projects at Karakun.

@@ -63,6 +63,12 @@
       {%- assign seo_tags = seo_tags | replace: slug_meta, name_meta -%}
     {%- endif -%}
   {%- endif -%}
+  {%- if page.noindex -%}
+    {%- comment -%} Utility and error pages: keep them out of the index, a canonical makes no sense there {%- endcomment -%}
+    {%- capture canonical_link -%}<link rel="canonical" href="{{ page.url | absolute_url }}" />{%- endcapture -%}
+    {%- assign seo_tags = seo_tags | remove: canonical_link -%}
+    <meta name="robots" content="noindex, follow">
+  {%- endif -%}
   {{ seo_tags }}
   {%- include structured-data.html -%}
 

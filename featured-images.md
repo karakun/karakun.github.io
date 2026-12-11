@@ -4,6 +4,7 @@ title:  "Featured Images"
 header:
   image: post
 hidden: true
+noindex: true
 ---
 
 An overview of the images that can be used as featured images for posts.

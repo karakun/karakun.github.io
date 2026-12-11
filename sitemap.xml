@@ -11,7 +11,7 @@ permalink: /sitemap.xml
 
 {% for entry in entries %}
   {% assign entry_url = entry.url | replace: 'index.html', '' %}
-  {% if entry.sitemap == false %}
+  {% if entry.sitemap == false or entry.noindex %}
     {% continue %}
   {% endif %}
   {% if excluded_urls contains entry_url %}
