@@ -26,7 +26,20 @@ contact:
   email: info@karakun.com
   company: Karakun AG
 url: "https://karakun.dev" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: karakun
+# Publisher data for the JSON-LD in _includes/structured-data.html
+organization:
+  name: Karakun AG
+  url: https://karakun.com
+  logo: https://karakun.com/wp-content/uploads/2019/07/Karakun_AG_Basel_Switzerland_Logo_01.png
+  telephone: "+41 61 551 36 00"
+  postal_code: "4051"
+  locality: Basel
+  country: CH
+  same_as:
+    - https://github.com/karakun
+    - https://karakun.social/@karakun
+    - https://www.youtube.com/c/karakun
+    - https://www.linkedin.com/company/karakun-ag/
 github_username:  karakun
 mastodon:
   - username: "karakun"
@@ -40,6 +53,14 @@ highlighter: rouge
 kramdown:
   syntax_highlighter: rouge
   input: GFM
+  # formerly implied by the github-pages gem
+  hard_wrap: false
+  gfm_quirks: paragraph_end
+  math_engine: mathjax
+  syntax_highlighter_opts:
+    default_lang: plaintext
+# formerly implied by the github-pages gem: posts dated in the future are published
+future: true
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
@@ -66,6 +87,9 @@ exclude:
   - Dockerfile.pagefind
   - draft.sh
   - LICENSE
+  - agent/
+  - karakun.dev-audit/
+  - .build-*/
 
 sass:
   style: compressed

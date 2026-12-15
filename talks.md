@@ -9,6 +9,7 @@ header:
 permalink: /talks/
 nav:
   bottom: false
+description: "Talks by Karakun developers at conferences and user groups on Java, JavaFX, software testing, open source and AI."
 ---
 ## More talks
 Several people at Karakun already did a bunch of talks before they founded Karakun as a new company.

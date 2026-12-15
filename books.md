@@ -8,4 +8,5 @@ header:
 permalink: /books/
 nav:
   bottom: false
+description: "Books written by Karakun developers, including Groovy in Action and the JavaFX 8 Refcard."
 ---

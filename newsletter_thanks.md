@@ -10,6 +10,7 @@ header:
 nav:
   bottom: false
   top: false
+noindex: true
 ---
 
 # Almost finished

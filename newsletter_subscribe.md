@@ -10,6 +10,7 @@ header:
 nav:
   bottom: true
   top: false
+description: "Subscribe to the Karakun newsletter to stay up to date with new articles, talks and news from Karakun AG."
 ---
 
 <form action="https://karakun.us7.list-manage.com/subscribe/post?u=3d37e4774b67e435846f1cee9&amp;id=7df9f6682e" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" novalidate>

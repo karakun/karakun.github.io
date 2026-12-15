@@ -4,7 +4,11 @@
 {%- assign page_image_size = page.header.imageSize | default: "cover" -%}
 {%- assign page_image_x = page.header.x | default: "center" -%}
 {%- assign page_image_y = page.header.y | default: "center" -%}
-{%- assign fallback_header_text = page.title | append: " by Karakun" -%}
+{%- if page.collection == "people" and page.firstName -%}
+  {%- assign fallback_header_text = page.firstName | append: " " | append: page.lastName | strip -%}
+{%- else -%}
+  {%- assign fallback_header_text = page.title | append: " by Karakun" -%}
+{%- endif -%}
 {%- assign header_tag = "h1" -%}
 {%- if page.layout == "post" or page.layout == "talk" or page.layout == "rico" or page.header.h1 == false -%}
   {%- assign header_tag = "div" -%}

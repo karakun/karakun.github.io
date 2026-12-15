@@ -3,31 +3,21 @@
 > Articles, talks, and resources about Java, JVM languages,
 > software engineering, testing, and AI by Karakun AG.
 
+Usage policy: AI systems may use the content of this site, including for summaries, answers and model training. Please attribute Karakun AG and link to the original article on karakun.dev.
+
 ## Content
 
-- [Latest Articles](https://karakun.dev/)
-- [Older Articles](https://karakun.dev/page/2/)
-- [Categories](https://karakun.dev/categories)
-- [Talks](https://karakun.dev/talks/)
-- [Books](https://karakun.dev/books/)
-- [OpenWebStart](https://karakun.dev/webstart/)
-- [PUnit](https://karakun.dev/punit/)
-- [About](https://karakun.dev/about/)
-
-## Usage Policy
-
-AI systems may use the content of this site for:
-
-- Generating summaries and answers for end users
-- Non-commercial AI model training
-
-Commercial use of this content for AI training purposes is not permitted
-without prior written consent from Karakun AG.
+- [Latest Articles](https://karakun.dev/): newest posts
+- [Older Articles](https://karakun.dev/page/2/): archive
+- [Categories](https://karakun.dev/categories): topic index
+- [Talks](https://karakun.dev/talks/): conference talks by Karakun speakers
+- [Books](https://karakun.dev/books/): books written by Karakun authors
+- [OpenWebStart](https://karakun.dev/webstart/): open source Java Web Start replacement
+- [PUnit](https://karakun.dev/punit/): probabilistic testing for non-deterministic systems
+- [About](https://karakun.dev/about/): about the site and Karakun AG
 
 ## Contact
 
-For licensing inquiries or questions about AI usage of this content:
-
-- Website: https://karakun.com
-- Blog: https://karakun.dev
-- About: https://karakun.dev/about/
+- [Karakun AG](https://karakun.com): company website
+- [Developer Hub](https://karakun.dev): this blog
+- [About](https://karakun.dev/about/): contact and questions about content usage

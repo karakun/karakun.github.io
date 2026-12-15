@@ -10,6 +10,7 @@ header:
 nav:
   bottom: false
 hidden: true
+description: "Rico is an open source application framework by Karakun for enterprise Java applications, forked from the Dolphin Platform. The project is on hold."
 ---
 
 <div class="notification">

@@ -10,6 +10,7 @@ header:
   text: Solve the problems of the <span class="my-karakun">future</span>
 nav:
   bottom: false
+noindex: true
 ---
 ## Our trainings and workshops
 Being prepaired for the future is always a mission critical task for modern IT companies. New technologies and
@@ -23,7 +24,7 @@ and stable applications our experts at Karakun created a rich set of training co
 While all of our courses will be held several times a year at 3 different locations in Europe we love to offer them
 as special in house trainings and workshops for companies. We can even discuss specific problems in a more
 concrete way than it would be possible in a mixed course with participants from different companies. If you are interested
-in doing one of our workshops at your company [just contact us]((mailto:hendrik.ebbers@karakun.com)).
+in doing one of our workshops at your company [just contact us](mailto:hendrik.ebbers@karakun.com).
 
 ## Open Workshops
 As already mentioned we provide our workshops and trainings at 3 different locations:
