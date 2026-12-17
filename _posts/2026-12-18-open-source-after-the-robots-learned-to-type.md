@@ -44,27 +44,20 @@ Three cartoon robots named [Voxxy, Droid and Biggy](https://game.devoxx.be/game.
 One of the seven keynotes was about [giving an open source robot a mind of its own](https://m.devoxx.com/events/dvbe26/talks/50102/from-brainless-to-brilliant-giving-an-open-source-robot-a-mind-of-its-own){:target="_blank"}.
 If you wanted to see where our profession is heading, this was the place to sit and watch.
 
-## <a id="six-questions-about-open-source-at-devoxx-belgium"></a> Six questions about open source at Devoxx Belgium
+## <a id="six-questions-about-open-source-at-devoxx-belgium"></a> Birds of a Feather: a dramatic shift in open source
 
 And yet, among all the robots and big screens, the session that stayed with me had no slides and no machine on stage. 
 It was a Birds of a Feather discussion on Thursday evening: [Open Source in the Age of AI: Where's the value?](https://m.devoxx.com/events/dvbe26/talks/8167/open-source-in-the-age-of-ai-where-s-the-value){:target="_blank"}, hosted by [Trisha Gee](https://trishagee.com){:target="_blank"}, Java Champion and co-author of *Head First Java*.
 
 Trisha wanted to bring together open source maintainers, contributors and enthusiasts to discuss the difficult questions around running an open source tool.
 
-The first questions are about money: how does a project support itself financially, and how do you decide what belongs in the open source offering and what should be commercial? 
-Then comes motivation: why do we create open source tools in the first place, and what are the pros and cons of having them in an AI world? 
-And finally, there is the business view from both sides: how do we build businesses around open source tools, and how do we use them to support businesses?
+The first questions are about money, namely how does a project support itself financially, and how do you decide what belongs in the open source offering and what should be commercial? Then comes motivation. 
+Particularly why do we create open source tools in the first place, and what are the pros and cons of having them in an AI world? And finally the business view from both sides, how do we build businesses around open source tools, and how do we use them to support businesses?
 
-Behind them sits one uncomfortable question. 
-If an AI agent can write code and answer questions that once took paid training, consulting or support to resolve, where is the value of open source now? 
-What if you can even use AI to rebuild a paid tool to suit your own needs?
+Behind them sits one uncomfortable question. If an AI agent can write the code, and answer what once took paid training, consulting or support, and if anyone can simply rebuild an existing paid tool with the help of AI, tailored to their own needs as closely as it gets, where is the value of open source now?
 
-The discussion with Trisha and other great people from the Devoxx Belgium community was enormous fun, and all of us went home with new insights. 
-The value sits in the people. 
-AI is not really breaking open source code. 
-It is straining the relationships that open source is made of, and those are the part we cannot afford to lose.
+The discussion with Trisha and other great people from the Devoxx Belgium community was enormous fun, and all of us went home with new insights. The value sits in the people. AI is not really breaking open source code. It is straining the relationships that open source is made of, and those are the part we cannot afford to lose.
 
-This article takes the questions in a different order: first the pros and cons in an AI world, then why we build open source at all and what that means for digital sovereignty, and finally the money.
 
 ## <a id="how-ai-is-affecting-open-source"></a> How AI is affecting open source
 
@@ -74,40 +67,35 @@ That imbalance explains most of what maintainers went through in 2026.
 RedMonk analyst Kate Holterhoff named it ["AI Slopageddon"](https://polyfactor.io/en/vibe-coding-open-source-crisis){:target="_blank"}: generated contributions that cost more to review than they are worth. 
 curl [ended its bug bounty](https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/){:target="_blank"} over invented vulnerability reports, and GitHub now lets a project [restrict or disable pull requests](https://blog.github.com/changelog/2026-02-13-new-repository-settings-for-configuring-pull-request-access/){:target="_blank"}.
 
-The second effect is quieter. 
-Developers ask an assistant and no longer visit the docs, the forum or the issue tracker, so maintainers lose the visibility they were paid in. 
-Tailwind kept growing, yet its company [laid off 75% of its engineering team](https://leaddev.com/?p=31277){:target="_blank"} after revenue fell by nearly 80%.
+The second effect is quieter. Developers ask an assistant and no longer visit the docs, the forum or the issue tracker, so maintainers lose the visibility they were paid in. The tools themselves are not the enemy. 
 
-The tools themselves are not the enemy. 
-In careful hands, AI analysers are [finding deep bugs](https://thenewstack.io/curls-daniel-stenberg-ai-is-ddosing-open-source-and-fixing-its-bugs/){:target="_blank"} that no earlier tool found. 
-What matters is whether a responsible person stands behind the result.
+In careful hands, AI analysers are finding deep bugs that no earlier tool found. What matters is whether a responsible person stands behind the result.
 
 ## <a id="why-open-source-communities-matter-beyond-the-code"></a> Why open source communities matter beyond the code
 
-Why do we create open source tools in the first place? 
-Because open source brings together people who share a socio-technical problem. 
-Each of us adds the piece we understand best, and together we build something none of us could have built alone.
+Why do we create open source tools in the first place?
+Because open source brought together people who shared a socio-technical problem.
+It advanced technology out of the core of human cooperation: many people, each adding the piece they understood best, producing something none of them could have built alone.
 
 A pull request used to be an introduction.
-Someone had read your code, understood your problem and cared enough to improve it. 
-Often that first patch was the start of a working relationship that lasted years. 
-
-A generated pull request with nobody behind it keeps the form and drops the meaning. 
-This is why slop hurts maintainers so much. 
+Someone had read your code, understood your problem and cared enough to improve it.
+Often that first patch was the start of a working relationship that lasted years.
+A generated pull request with nobody behind it keeps the form and drops the meaning.
+This is why slop hurts maintainers so much.
 It wastes their time, and it also imitates the gesture that used to mean "I want to build this with you".
 
-We used to go to conferences to present our open source work, and that is where we met people who cared about the same problems. 
-A hallway conversation after a talk turned a user into a contributor and a stranger into a co-maintainer. 
-Agents skip that whole loop. 
+We used to go to conferences to present our open source work, and that is where we found the like-minded.
+A hallway conversation after a talk turned a user into a contributor and a stranger into a co-maintainer.
+Agents skip that whole loop.
 They read no docs page, file no thoughtful bug report and attend no conference.
 
-So the exchange between people matters more today than it did before. 
-People need each other. 
-In working with others, we develop our skills, become creative and contribute to something we care about. 
-No LLM does that for us -- and I do not want one to.
-
-The practical conclusion is simple. 
-If code is cheap, then trust, judgement and shared understanding are what a project is really made of. Those grow only between people.
+So the exchange between people matters more today than it did before.
+People need each other.
+In working with others we develop, become creative and contribute to something we care about.
+No model does that for us, and I do not want one to.
+The practical conclusion is simple.
+If code is cheap, then trust, judgement and shared understanding are what a project is really made of.
+Those grow only between people.
 
 ## <a id="how-contributors-earn-trust-in-a-pull-request"></a> How contributors earn trust in a pull request
 
@@ -250,7 +238,7 @@ Present your project.
 Talk to the person whose library you use every day, thank them, ask what they need, and listen.
 
 That last point is where I started. 
-A Birds of a Feather session is exactly that: people who care about open source in one room, without slides, working through hard questions together. 
+A Birds of a Feather session is exactly that: people who care about open source in one room, working through hard questions together. 
 As long as we keep meeting like that, open source has its best years ahead of it. 
 The robots are welcome to sit in the audience and take notes.
 
