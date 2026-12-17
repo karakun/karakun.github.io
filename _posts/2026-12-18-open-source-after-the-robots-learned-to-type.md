@@ -67,9 +67,12 @@ It is straining the relationships that open source is made of, and those are the
 
 ## <a id="how-ai-is-affecting-open-source"></a> How AI is affecting open source
 
-Writing code has become almost free. 
+Writing code has become almost free.
+
 Reviewing it has not. 
+
 That imbalance explains most of what maintainers went through in 2026. 
+
 RedMonk analyst Kate Holterhoff named it ["AI Slopageddon"](https://polyfactor.io/en/vibe-coding-open-source-crisis){:target="_blank"}: generated contributions that cost more to review than they are worth. 
 curl [ended its bug bounty](https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/){:target="_blank"} over invented vulnerability reports, and GitHub now lets a project [restrict or disable pull requests](https://blog.github.com/changelog/2026-02-13-new-repository-settings-for-configuring-pull-request-access/){:target="_blank"}.
 
