@@ -22,7 +22,7 @@ From AI-generated pull requests and trust between contributors and maintainers t
 
 ## Table of Contents
 
-* [Six questions about open source at Devoxx Belgium](#six-questions-about-open-source-at-devoxx-belgium)
+* [Birds of a Feather: a dramatic shift in open source](#a-dramatic-shift-in-open-source)
 * [How AI is affecting open source](#how-ai-is-affecting-open-source)
 * [Why open source communities matter beyond the code](#why-open-source-communities-matter-beyond-the-code)
 * [How contributors earn trust in a pull request](#how-contributors-earn-trust-in-a-pull-request)
@@ -44,19 +44,25 @@ Three cartoon robots named [Voxxy, Droid and Biggy](https://game.devoxx.be/game.
 One of the seven keynotes was about [giving an open source robot a mind of its own](https://m.devoxx.com/events/dvbe26/talks/50102/from-brainless-to-brilliant-giving-an-open-source-robot-a-mind-of-its-own){:target="_blank"}.
 If you wanted to see where our profession is heading, this was the place to sit and watch.
 
-## <a id="six-questions-about-open-source-at-devoxx-belgium"></a> Birds of a Feather: a dramatic shift in open source
+## <a id="a-dramatic-shift-in-open-source"></a> Birds of a Feather: a dramatic shift in open source
 
 And yet, among all the robots and big screens, the session that stayed with me had no slides and no machine on stage. 
 It was a Birds of a Feather discussion on Thursday evening: [Open Source in the Age of AI: Where's the value?](https://m.devoxx.com/events/dvbe26/talks/8167/open-source-in-the-age-of-ai-where-s-the-value){:target="_blank"}, hosted by [Trisha Gee](https://trishagee.com){:target="_blank"}, Java Champion and co-author of *Head First Java*.
 
 Trisha wanted to bring together open source maintainers, contributors and enthusiasts to discuss the difficult questions around running an open source tool.
 
-The first questions are about money, namely how does a project support itself financially, and how do you decide what belongs in the open source offering and what should be commercial? Then comes motivation. 
-Particularly why do we create open source tools in the first place, and what are the pros and cons of having them in an AI world? And finally the business view from both sides, how do we build businesses around open source tools, and how do we use them to support businesses?
+The first questions are about money, namely how does a project support itself financially, and how do you decide what belongs in the open source offering and what should be commercial? 
+Then comes motivation. 
+Particularly why do we create open source tools in the first place, and what are the pros and cons of having them in an AI world? 
+And finally the business view from both sides, how do we build businesses around open source tools, and how do we use them to support businesses?
 
-Behind them sits one uncomfortable question. If an AI agent can write the code, and answer what once took paid training, consulting or support, and if anyone can simply rebuild an existing paid tool with the help of AI, tailored to their own needs as closely as it gets, where is the value of open source now?
+Behind them sits one uncomfortable question. 
+If an AI agent can write the code, and answer what once took paid training, consulting or support, and if anyone can simply rebuild an existing paid tool with the help of AI, tailored to their own needs as closely as it gets, where is the value of open source now?
 
-The discussion with Trisha and other great people from the Devoxx Belgium community was enormous fun, and all of us went home with new insights. The value sits in the people. AI is not really breaking open source code. It is straining the relationships that open source is made of, and those are the part we cannot afford to lose.
+The discussion with Trisha and other great people from the Devoxx Belgium community was enormous fun, and all of us went home with new insights. 
+The value sits in the people. 
+AI is not really breaking open source code. 
+It is straining the relationships that open source is made of, and those are the part we cannot afford to lose.
 
 
 ## <a id="how-ai-is-affecting-open-source"></a> How AI is affecting open source
@@ -67,9 +73,12 @@ That imbalance explains most of what maintainers went through in 2026.
 RedMonk analyst Kate Holterhoff named it ["AI Slopageddon"](https://polyfactor.io/en/vibe-coding-open-source-crisis){:target="_blank"}: generated contributions that cost more to review than they are worth. 
 curl [ended its bug bounty](https://daniel.haxx.se/blog/2026/01/26/the-end-of-the-curl-bug-bounty/){:target="_blank"} over invented vulnerability reports, and GitHub now lets a project [restrict or disable pull requests](https://blog.github.com/changelog/2026-02-13-new-repository-settings-for-configuring-pull-request-access/){:target="_blank"}.
 
-The second effect is quieter. Developers ask an assistant and no longer visit the docs, the forum or the issue tracker, so maintainers lose the visibility they were paid in. The tools themselves are not the enemy. 
+The second effect is quieter. 
+Developers ask an assistant and no longer visit the docs, the forum or the issue tracker, so maintainers lose the visibility they were paid in. 
+The tools themselves are not the enemy. 
 
-In careful hands, AI analysers are finding deep bugs that no earlier tool found. What matters is whether a responsible person stands behind the result.
+In careful hands, AI analysers are finding deep bugs that no earlier tool found. 
+What matters is whether a responsible person stands behind the result.
 
 ## <a id="why-open-source-communities-matter-beyond-the-code"></a> Why open source communities matter beyond the code
 
