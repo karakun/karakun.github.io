@@ -49,7 +49,7 @@ If you wanted to see where our profession is heading, this was the place to sit 
 And yet, among all the robots and big screens, the session that stayed with me had no slides and no machine on stage. 
 It was a Birds of a Feather discussion on Thursday evening: [Open Source in the Age of AI: Where's the value?](https://m.devoxx.com/events/dvbe26/talks/8167/open-source-in-the-age-of-ai-where-s-the-value){:target="_blank"}, hosted by [Trisha Gee](https://trishagee.com){:target="_blank"}, Java Champion and co-author of *Head First Java*.
 
-Trisha wanted to bring together open source maintainers, contributors and enthusiasts to discuss the difficult questions around running an open source tool.
+Trisha wanted to bring together open source maintainers, contributors and enthusiasts to discuss the difficult questions around running an open source project.
 
 The first questions are about money, namely how does a project support itself financially, and how do you decide what belongs in the open source offering and what should be commercial? 
 Then comes motivation. 
