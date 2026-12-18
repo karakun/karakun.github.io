@@ -53,8 +53,8 @@ Trisha wanted to bring together open source maintainers, contributors and enthus
 
 The first questions are about money, namely how does a project support itself financially, and how do you decide what belongs in the open source offering and what should be commercial? 
 Then comes motivation. 
-Particularly why do we create open source tools in the first place, and what are the pros and cons of having them in an AI world? 
-And finally the business view from both sides, how do we build businesses around open source tools, and how do we use them to support businesses?
+Particularly why do we create open source software in the first place, and what are the pros and cons of having such in an AI world? 
+And finally the business view from both sides, how do we build businesses around open source, and how do we use it to support businesses?
 
 Behind them sits one uncomfortable question. 
 If an AI agent can write the code, and answer what once took paid training, consulting or support, and if anyone can simply rebuild an existing paid tool with the help of AI, tailored to their own needs as closely as it gets, where is the value of open source now?
