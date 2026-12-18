@@ -5,8 +5,26 @@ layout: article
 {%- if page.alumni == true -%}
   <p>This page relates to a former member of Karakun</p>
 {%- else -%}
-  {% assign talks = site.data.talks | where: "author", page.name %}
-  {% assign books = site.data.books | where_exp:"book", "book.authors contains page.name" %}
+  {% assign talks = "" | split: "," %}
+  {% for talk in site.talks %}
+  	{% assign speakers_json = talk.speakers | jsonify %}
+  	{% assign speakers_type = speakers_json | slice: 0 %}
+  	{% assign matching_speaker = false %}
+
+  {% if speakers_type == "[" %}
+    {% if talk.speakers contains page.name %}
+      {% assign matching_speaker = true %}
+    {% endif %}
+  {% elsif talk.speakers == page.name %}
+    {% assign matching_speaker = true %}
+  {% endif %}
+
+  {% if matching_speaker %}
+    {% assign talks = talks | push: talk %}
+  {% endif %}
+  {% endfor %}
+  
+{% assign books = site.data.books | where_exp:"book", "book.authors contains page.name" %}
   <p>{{ page.description }}</p>
 
   <h3>Connect with {{ page.firstName }}</h3>
@@ -28,14 +46,25 @@ layout: article
       {% endif %}
   </ul>
 
-  {% if talks.size > 0 %}
-    <h3>Talks</h3>
-    <ul>
-      {% for talk in talks %}
-        <li>{{ talk.name }}</li>
-      {% endfor %}
-    </ul>
-  {% endif %}
+{% assign authored_posts = site.posts | where_exp: "post", "post.authors contains page.name" | sort: "date" | reverse | slice: 0, 4 %}
+{% if authored_posts.size > 0 %}
+  <h3>Latest articles by {{ page.firstName | escape }}</h3>
+  <ul>
+    {% for post in authored_posts %}
+      <li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+{% endif %}
+
+
+ {% if talks.size > 0 %}
+  <h3>Talks by {{ page.firstName | escape }}</h3>
+  <ul>
+    {% for talk in talks %}
+      <li><a href="{{ talk.url | relative_url }}">{{ talk.title | escape }}</a></li>
+    {% endfor %}
+  </ul>
+{% endif %}
   {% if books.size > 0 %}
     <h3>Books</h3>
     <ul>
